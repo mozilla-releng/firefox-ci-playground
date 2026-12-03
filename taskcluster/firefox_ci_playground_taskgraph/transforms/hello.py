@@ -1,19 +1,13 @@
-from voluptuous import ALLOW_EXTRA, Required
-
 from taskgraph.transforms.base import TransformSequence
 from taskgraph.util.schema import Schema
 
-transforms = TransformSequence()
 
-HELLO_SCHEMA = Schema(
-    {
-        Required("noun"): str,
-    },
-    extra=ALLOW_EXTRA,
-)
+class HelloSchema(Schema, forbid_unknown_fields=False, kw_only=True):
+    noun: str
+
 
 transforms = TransformSequence()
-transforms.add_validate(HELLO_SCHEMA)
+transforms.add_validate(HelloSchema)
 
 
 @transforms.add
