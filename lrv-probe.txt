@@ -3,8 +3,7 @@ line 2
 line 3
 line 4
 first change
-temporary
-will change
+modified again
 stable
 line 6
 line 7
@@ -29,7 +28,7 @@ line 25
 line 26
 line 27
 line 28
-line 29
+last change
 line 30
 line 31
 line 32
